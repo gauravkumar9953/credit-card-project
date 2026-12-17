@@ -1,0 +1,11 @@
+
+# Ignore large CSV datasets
+*.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+venv/
+.venv/
